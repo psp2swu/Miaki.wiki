@@ -5,7 +5,7 @@
 **3.** Install `MIAKI.vpk`
 
 **4.** Open the app and follow the instructions:
-            > Press **X**
+            * Press **X**
 
 **5.** Flashing takes around 25–30 minutes. Do not turn off the console during this process.
 
