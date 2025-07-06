@@ -1,0 +1,1 @@
+This project is released under the MIT License. See [LICENSE](https://github.com/cem-3000ve1/Miaki/blob/main/LICENSE) for full terms.
