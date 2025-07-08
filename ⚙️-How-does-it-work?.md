@@ -81,7 +81,7 @@ Each console has a different value for the 4th byte (`0x102`, `0x101`, etc.):
 
 ---
 
-### Testkit Spoof
+### Testkit Spoof (DEX)
 
 ```c
 unsigned char testkit_pscode[0x8] = {
@@ -96,7 +96,7 @@ unsigned char testkit_pscode[0x8] = {
 };
 ```
 
-### Devkit Spoof
+### Devkit Spoof (TOOL)
 
 ```c
 unsigned char testkit_pscode[0x8] = {
@@ -111,7 +111,7 @@ unsigned char testkit_pscode[0x8] = {
 };
 ```
 
-### Internal Test Unit (Prototype)
+### Internal Test Unit (Prototype // TEST)
 
 ```c
 unsigned char testkit_pscode[0x8] = {
